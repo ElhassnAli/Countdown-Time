@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --Grayishblue: hsl(237, 18%, 59%);
+  --Softred: hsl(345, 95%, 68%);
+  --White: hsl(0, 0%, 100%);
+  --Darkdesaturatedblue: hsl(236, 21%, 26%);
+  --Verydarkblue: hsl(235, 16%, 14%);
+  --Verydark-mostly-blackblue: hsl(234, 17%, 12%);
+}
+
+h1 {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  font-family: "Red Hat Text", sans-serif;
+  color: #fff;
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-image: url(./launch-countdown-timer-main/images/pattern-hills.svg),
+    url(./launch-countdown-timer-main/images/bg-stars.svg);
+  background-size: 100%, cover;
+  background-color: #1e1e2a;
+  background-position: bottom, bottom;
+  background-repeat: no-repeat;
+  flex-direction: column;
+}
+
+.main {
+  max-width: 100%;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.count-dawn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+}
+.count-dawn div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  width: 25%;
+  margin: 0 15px;
+}
+.count-dawn div h3 {
+  font-size: 46px;
+  padding: 20px;
+  color: var(--Softred);
+  background: linear-gradient(#2c2c44, #34364f);
+  letter-spacing: 2px;
+  border-radius: 10px;
+}
+.count-dawn div p {
+  font-size: 18px;
+  font-family: "Red Hat Text", sans-serif;
+  color: var(--Grayishblue);
+}
+@media (max-width: 600px) {
+  .count-dawn div h3 {
+    font-size: 24px;
+  }
+  .count-dawn div {
+    width: 20%;
+    margin-bottom: 20px;
+    margin: 0;
+  }
+  .count-dawn div p {
+    font-size: 15px;
+    text-align: center;
+  }
+}
+.footer img {
+  margin: 0 20px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
